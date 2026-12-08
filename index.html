@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <a href="#home" class="logo">MySite</a>
+    <button class="menu-btn" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+    <nav class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#features">Features</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="container hero">
+      <div>
+        <h1>Build once, fit every screen</h1>
+        <p>A responsive website made with HTML, CSS and JavaScript.</p>
+        <a href="#features" class="btn">Get Started</a>
+      </div>
+      <div class="hero-image">&#128187;</div>
+    </section>
+
+    <section id="features" class="container">
+      <h2>Features</h2>
+      <div class="grid">
+        <article class="card"><h3>Mobile</h3><p>Single column with a toggle menu.</p></article>
+        <article class="card"><h3>Tablet</h3><p>Two-column grid and top navigation.</p></article>
+        <article class="card"><h3>Desktop</h3><p>Side-by-side hero and three columns.</p></article>
+        <article class="card"><h3>Fast</h3><p>No libraries or frameworks.</p></article>
+        <article class="card"><h3>Themed</h3><p>Change one color to restyle the site.</p></article>
+        <article class="card"><h3>Simple</h3><p>Small files that are easy to extend.</p></article>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2>Contact</h2>
+        <form id="contact-form">
+          <input type="text" id="name" placeholder="Your name" aria-label="Your name" required>
+          <input type="email" placeholder="Your email" aria-label="Your email" required>
+          <textarea rows="4" placeholder="Message" aria-label="Message" required></textarea>
+          <button type="submit" class="btn">Send</button>
+          <p id="form-status" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>&copy; <span id="year"></span> MySite</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

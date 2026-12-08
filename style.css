@@ -1,0 +1,59 @@
+:root { --primary: #3f51b5; --light: #e8eaf6; --text: #1f2233; }
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { font-family: system-ui, Arial, sans-serif; color: var(--text); line-height: 1.6; }
+section { scroll-margin-top: 64px; }
+
+/* Mobile styles come first */
+.navbar {
+  position: sticky; top: 0; z-index: 10;
+  display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+  min-height: 64px; padding: 0 24px;
+  background: #fff; box-shadow: 0 1px 6px rgb(0 0 0 / 10%);
+}
+.logo { font-size: 1.4rem; font-weight: bold; color: var(--primary); text-decoration: none; }
+.menu-btn { font-size: 1.6rem; background: none; border: 0; cursor: pointer; }
+.nav-links { display: none; width: 100%; flex-direction: column; padding-bottom: 12px; }
+.nav-links.open { display: flex; }
+.nav-links a { padding: 8px 0; color: var(--text); text-decoration: none; }
+.nav-links a:hover { color: var(--primary); }
+
+.container { max-width: 1100px; margin: 0 auto; padding: 48px 24px; }
+h1 { font-size: 2rem; line-height: 1.2; margin-bottom: 16px; }
+h2 { text-align: center; margin-bottom: 24px; }
+
+.hero { display: grid; gap: 32px; text-align: center; }
+.hero p { margin-bottom: 24px; }
+.hero-image {
+  display: grid; place-items: center; min-height: 220px;
+  font-size: 6rem; background: var(--light); border-radius: 24px;
+}
+.btn {
+  display: inline-block; padding: 12px 28px;
+  background: var(--primary); color: #fff; font: inherit;
+  border: 0; border-radius: 30px; text-decoration: none; cursor: pointer;
+}
+
+.grid { display: grid; gap: 16px; grid-template-columns: 1fr; }
+.card { padding: 24px; text-align: center; background: var(--light); border-radius: 12px; }
+
+.contact { background: #f4f5fa; }
+form { display: grid; gap: 12px; max-width: 500px; margin: 0 auto; text-align: center; }
+input, textarea { width: 100%; padding: 12px; font: inherit; border: 1px solid #ccc; border-radius: 8px; }
+footer { padding: 24px; text-align: center; }
+
+/* Tablet */
+@media (min-width: 600px) {
+  .menu-btn { display: none; }
+  .nav-links { display: flex; width: auto; flex-direction: row; gap: 24px; padding: 0; }
+  .grid { grid-template-columns: repeat(2, 1fr); }
+  .hero-image { min-height: 300px; }
+}
+
+/* Desktop */
+@media (min-width: 1024px) {
+  .hero { grid-template-columns: 1fr 1fr; align-items: center; text-align: left; }
+  h1 { font-size: 3rem; }
+  .grid { grid-template-columns: repeat(3, 1fr); }
+}
